@@ -1,4 +1,4 @@
-An alternative to using your public key is to use a JWT token that is produced using you public or private key. You should __never__ distribute your private key to the client as it posses a serious security risk. However, when properly secured on your own server, this private key can be used to produce a [JSON Web Token](https://auth0.com/docs/jwt)(JWT) that can be used for secure operations. 
+An alternative to using your public key is to use a JWT token that is produced using your public or private key. You should __never__ distribute your private key to the client as it possesses a serious security risk. However, when properly secured on your own server, this private key can be used to produce a [JSON Web Token](https://auth0.com/docs/jwt)(JWT) that can be used for secure operations. 
 
 ## How
 Revops.io has provided a secure endpoint, `https://vault.revops.io/token`. Your request header should look like this: 
