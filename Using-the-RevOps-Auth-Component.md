@@ -1,4 +1,4 @@
-When using more than one revops.js component at a time it can be cumbersome to provide authentication or account information to each component. In this case, we recommend using the `<RevOpsAuth />` component to wrap the other components. It can be used to authenticate all of the children at the same time and passes the access token to the children. Additionally, `RevOpsAuth` will also pass along any properties you provide to its children. This helps eliminate the need to duplicate 
+When using more than one revops.js component at a time it can be cumbersome to provide authentication or account information to each component. In this case, we recommend using the `<RevOpsAuth />` component to wrap the other components. It can be used to authenticate all of the children at the same time and passes the access token to the children.
 
 ``` jsx
 <RevOpsAuth
