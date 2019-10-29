@@ -1,0 +1,1 @@
+JWTs provide the most secure way to authentication to RevOps.  
