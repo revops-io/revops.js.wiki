@@ -1,8 +1,8 @@
 ## Authentication
 
-When users enter their payment information into your revops.js application they are submitting sensitive financial and personal data.  To keep this data secure and confidential, the RevOps platform requires that all revops.js requests be authenticated with an API key or access token.  The method that you use will depend on the task you want to accomplish.
+When users enter their payment information into your revops.js application they are submitting sensitive financial and personal data.  To keep this data secure and confidential, the RevOps platform requires that all revops-js requests be authenticated with an API key or access token.  The method that you use will depend on the task you want to accomplish.
 
-The two authentication methods currently supported by revops.js:
+The two authentication methods currently supported by revops-js:
 
 | Method | Security | Use Cases|
 | -- | -- | -- |
