@@ -1,4 +1,4 @@
-#Authentication
+# Authentication
 
 When users enter their payment information into your revops.js application they are submitting sensitive financial data that must be kept secure and confidential.  To keep this data secure, the RevOps platform requires that all revops.js requests be authenticated with an API key or access token.  The method that you use to will depend on the use-case or task you want to accomplish.
 
