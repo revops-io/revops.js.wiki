@@ -9,6 +9,8 @@ __Required Properties__
 | instrument.id | The id assigned to the instrument you wish to edit  |
 | getToken() | A callback that uses the above instrument to get the JWT needed to retrieve the instrument |
 
+__Note:__ Currently, this workflow is only supported with the getToken() callback method. See [Build a Secure Auth Token Server](https://github.com/revops-io/revops.js/wiki/Build-a-Secure-Auth-Token-Server) for more information.
+
 ```jsx
 <PaymentMethod
   getToken={this.getToken} // auth callback to get JWT
@@ -21,6 +23,4 @@ __Required Properties__
   }}
 />
 ```
-Optionally, you may provide the `getToken()` callback and the account information to the `<RevOpsAuth />` component.
-
-__Note:__ Currently, this flow is only supported with the getToken() callback token flow. See [Build a Secure Auth Token Server](https://github.com/revops-io/revops.js/wiki/Build-a-Secure-Auth-Token-Server) for more information.
+__Optionally__ you may provide the `getToken()` callback and the account information to the `<RevOpsAuth />` component.
