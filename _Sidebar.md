@@ -4,5 +4,6 @@
     * [Scopes](https://github.com/revops-io/revops.js/wiki/Scopes)
   * [Quickstart Guides](https://github.com/revops-io/revops.js/wiki/Usage)
     * [Creating New Accounts](https://github.com/revops-io/revops.js/wiki/)
+    * [Building an Auth Token Server](https://github.com/revops-io/revops.js/wiki/Build-a-Secure-Auth-Token-Server)
     * [Updating Instruments](https://github.com/revops-io/revops.js/wiki/)
   * [Recommendations](https://github.com/revops-io/revops.js/wiki/Recommendations)
