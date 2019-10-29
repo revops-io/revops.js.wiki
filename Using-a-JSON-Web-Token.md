@@ -4,7 +4,7 @@ An alternative to using your public key is to use a [JSON Web Token](https://aut
 Revops.io has provided a secure endpoint, `https://vault.revops.io/token?=accountId=`.
 ```
 $> curl 'https://vault.revops.io/token?accountId=*' \
-        -H 'Authorization: Bearer pk_sandbox_6c2af85209974a3091741c41eaac67d1' \
+        -H 'Authorization: Bearer pk_sandbox_<your_api_key>' \
         -H 'Content-type: application/json'
 ```
 
