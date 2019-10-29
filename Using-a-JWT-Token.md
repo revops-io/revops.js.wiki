@@ -1,6 +1,6 @@
 An alternative to using your public key is to use a [JSON Web Token](https://auth0.com/docs/jwt)(JWT) that is produced using your public or private key. 
 
-## How
+## Getting a JWT 
 Revops.io has provided a secure endpoint, `https://vault.revops.io/token`.
 ```
 $> curl 'https://vault.revops.io/token?accountId=*' \
