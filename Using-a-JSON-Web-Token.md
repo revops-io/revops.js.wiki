@@ -1,4 +1,4 @@
-An alternative to using your public key is to use a [JSON Web Token](https://auth0.com/docs/jwt)(JWT) that is produced using your public or private key. the request
+An alternative to using your public key is to use a [JSON Web Token](https://auth0.com/docs/jwt)(JWT) that is produced using your public or private key.
 
 ## Getting a JWT 
 Revops.io has provided a secure endpoint, `https://vault.revops.io/token?=accountId=`.
@@ -19,5 +19,5 @@ __Example token grant__
 }
 ``` 
 
-The `access_token` can be provided directly to the revops.js components or be fetched when needed, using a callback to an authentication server. Our example on how to build an authentication server can be helpful for learning how to use a callback to get a new token. 
+The `access_token` can be provided directly to the revops.js components or be fetched when needed, using a callback to an authentication server. The [Build an Auth Server](https://github.com/revops-io/revops.js/wiki/Build-a-Secure-Auth-Token-Server) example can be helpful for learning how to use a callback to get a new token. 
 
