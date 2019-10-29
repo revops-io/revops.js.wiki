@@ -1,14 +1,14 @@
-# Authentication
+## Authentication
 
-When users enter their payment information into your revops.js application they are submitting sensitive financial data that must be kept secure and confidential.  To keep this data secure, the RevOps platform requires that all revops.js requests be authenticated with an API key or access token.  The method that you use to will depend on the use-case or task you want to accomplish.
+When users enter their payment information into your revops.js application they are submitting sensitive financial data that must be kept secure and confidential.  To keep this data secure, the RevOps platform requires that all revops.js requests be authenticated with an API key or access token.  The method that you use will depend on the use-case or task you want to accomplish.
 
-The two methods that are currently supported through revops.js:
+The two methods that are currently supported by revops.js:
 
-| Method | Security Level | Use Cases|
+| Method | Security | Use Cases|
 | -- | -- | -- |
 | API Key | Long lived public API key | Publicly accessible user account creation pages |
-| Access tokens | Limited scopes and lifetimes | Updating payment instruments, Viewing instrument data |
+| JSON Web Token (JWT) | Limited scopes and lifetimes | Updating payment instruments, Viewing instrument data |
 
-The API key method is suitable for publicly accessible account creation pages.  This key has a limited scope and cannot be used to access data or perform operations beyond those required to create new accounts.
+The API key method is suitable for account creation pages or onboarding flows that are public, e.g., freemium service onboarding. Your public API key has a limited scope and cannot be used to access data or perform operations beyond those required to create new accounts.
 
-The Access token lets you request additional scopes to access additional information and . To keep your information secure, these access tokens are limited both in scope and expire. 
+For all other use-cases, you can use a short-lived JWT with additional scopes to access data and perform extended operations, e.g., update payment instrument information.  Since these access tokens let you operate over sensitive information, RevOps will always generate short-lived tokens that are restricted in scope. 
