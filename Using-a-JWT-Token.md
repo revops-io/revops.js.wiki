@@ -9,7 +9,7 @@ $> curl 'https://vault.revops.io/token?accountId=*' \
 ```
 
 
-When performed correctly you will receive a JSON object that looks like this: 
+When the token is granted you will receive a JSON object that looks like this: 
 ``` JSON
 { 
   "access_token": "(a base64 JWT encoding)",
@@ -19,3 +19,4 @@ When performed correctly you will receive a JSON object that looks like this:
 }
 ``` 
 
+This token can be provided directly to the revops.js components or be fetched when needed using a callback to an authentication server. Our example on how to build an authentication server can be helpful for learning how to use a callback to get a new token. 
