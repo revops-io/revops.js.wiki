@@ -1,3 +1,15 @@
-Welcome to the revops.js wiki!
+Welcome to the revops.js wiki! Our docs are here to help you with everything you need to get started.
 
-See more [https://www.revops.io/docs](https://www.revops.io/docs)
+## Quick Links
+
+  * [Authentication](https://github.com/revops-io/revops.js/wiki/RevOps-Auth)
+    * [Overview](https://github.com/revops-io/revops.js/wiki/Authentication-Overview)
+    * [Scopes](https://github.com/revops-io/revops.js/wiki/Scopes)
+  * [Quickstart Guides](https://github.com/revops-io/revops.js/wiki/Quickstart-Guide)
+    * [Creating New Accounts](https://github.com/revops-io/revops.js/wiki/)
+    * [Building an Auth Token Server](https://github.com/revops-io/revops.js/wiki/Build-a-Secure-Auth-Token-Server)
+    * [Updating Instruments](https://github.com/revops-io/revops.js/wiki/Updating-Instruments)
+  * [Recommendations](https://github.com/revops-io/revops.js/wiki/Recommendations)
+
+
+Additional documentation and quickstart guides are available at [https://www.revops.io/docs](https://www.revops.io/docs)
