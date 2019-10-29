@@ -2,7 +2,7 @@
   * [Authentication](https://github.com/revops-io/revops.js/wiki/Authentication)
     * [Overview](https://github.com/revops-io/revops.js/wiki/Authentication-Overview)  
     * [Scopes](https://github.com/revops-io/revops.js/wiki/Scopes)
-    * [Configuration](https://github.com/revops-io/revops.js/wiki/RevOps-Auth)
+    * [RevOps Auth Component](https://github.com/revops-io/revops.js/wiki/Using-the-RevOps-Auth-Component)
   * [Quickstart Guides](https://github.com/revops-io/revops.js/wiki/Quickstart-Guide)
     * [Using a JSON Web Token](https://github.com/revops-io/revops.js/wiki/Using-a-JSON-Web-Token)
     * [Building an Auth Token Server](https://github.com/revops-io/revops.js/wiki/Build-a-Secure-Auth-Token-Server)
