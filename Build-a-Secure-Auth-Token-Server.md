@@ -146,8 +146,8 @@ We should see a payload that looks like this:
 ```
 You may also want to decode the JWT using [https://jwt.io/](https://jwt.io/)
 
-# Wrapping Up
-In the end you should have an example of a basic authorization flow that protects your secret key but also provides access to the full capability of revops.js
+# Wrapping up
+Alright, you did it! You built a server that can get a token to communicate with RevOps.
 
 ## Additional Help
 If you need any additional help or have suggestions on how we can improve, please contact support@revops.io. 
