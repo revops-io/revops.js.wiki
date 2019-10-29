@@ -14,7 +14,9 @@ When using more than one revops.js component at a time it can be cumbersome to p
     // collect the primary payment instrument
     this.state.primaryInstrument === true &&
     <PaymentMethod
-      isPrimary={true}
+      instrument={{
+        isPrimary: true
+      }}
       methods={['credit-card', 'ach', 'plaid']}
       onComplete={(accountObject) => {
         this.setState({ success: true, accountObject })
@@ -27,6 +29,9 @@ When using more than one revops.js component at a time it can be cumbersome to p
     this.state.primaryInstrument === false &&
     <PaymentMethod
       isPrimary={false}
+      instrument={{
+        isPrimary: false
+      }}
       methods={['credit-card', 'ach', 'plaid']}
       onComplete={(accountObject) => {
         this.setState({ success: true, accountObject })
