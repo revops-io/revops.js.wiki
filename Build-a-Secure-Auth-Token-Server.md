@@ -1,5 +1,5 @@
 # Intro
-This how-to covers how to build an authentication server to get a token from RevOps using Node and express.js. 
+This how-to covers how to build an authentication server to get a token from RevOps using Node and express.js.
 
 # Pre-flight Checklist
 - [Node/NPM](https://nodejs.org/en/download/) installed
