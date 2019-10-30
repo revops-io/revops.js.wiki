@@ -25,13 +25,13 @@ export default App
 ```
 
 ## Props for `<PaymentMethod />`
-__Authorization Properties:__ You must supply at least one way of authorizing the request.
+__Authorization Properties:__ You must supply at least one way of authorizing the request. These properties may also be supplied to the <RevOpsAuth /> component and passed down via prop drilling.
 
 | Prop     |      type      |  Description |
 |----------|:--------------:|:-------------|
-| publicKey |  PropTypes.string| RevOps API Public Key. |
-| accessToken |  PropTypes.string| RevOps API JWT. |
-| getToken() |  PropTypes.func| A callback method to retrieve a token. Required when editing an Instrument |
+| publicKey | PropTypes.string| RevOps API Public Key. |
+| accessToken | PropTypes.string| RevOps API JWT. |
+| getToken() | PropTypes.func| A callback method to retrieve a token. __Required__ when editing an Instrument |
 
 | Prop     |      type      |  Description |
 |----------|:--------------:|:-------------|
