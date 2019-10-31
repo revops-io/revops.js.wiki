@@ -2,4 +2,4 @@ To keep your customer data secure, RevOps authenticates all incoming requests. F
 
 * [Overview](https://github.com/revops-io/revops.js/wiki/Authentication-Overview)  
 * [Scopes](https://github.com/revops-io/revops.js/wiki/Scopes)
-* [Configuration](https://github.com/revops-io/revops.js/wiki/RevOps-Auth)
+* [Using a JSON Web Token](https://github.com/revops-io/revops.js/wiki/Using-a-JSON-Web-Token)
