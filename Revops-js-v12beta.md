@@ -1,6 +1,6 @@
 # Revops-js Version 12
 
-> This is the previous documentation for version 12 beta and before. 
+> This is the previous README for version 12 beta and before. 
 
 RevOps helps software businesses setup their usage-based pricing and billing. Request an account at https://www.revops.io to start automating your pricing today.
 
