@@ -25,7 +25,7 @@ export default App
 ```
 
 ## Props for `<PaymentMethod />`
-__Authorization Properties:__ You must supply at least one way of authorizing the request. These properties may also be supplied to the <RevOpsAuth /> component and passed down via prop drilling.
+__Authorization Properties:__ You must supply at least one way of authorizing the request. These properties may also be supplied to the `<RevOpsAuth />` component and passed down via prop drilling.
 
 | Prop     |      type      |  Description |
 |----------|:--------------:|:-------------|
