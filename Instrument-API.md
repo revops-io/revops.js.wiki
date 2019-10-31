@@ -14,5 +14,3 @@ Customers want to pay for their services using the payment methods they prefer. 
 | postalCode | PropTypes.string | The postal code needed for the instrument | ✅
 | currency | PropTypes.string | The currency to be used for the instrument |
 | isPrimary | ProptTypes.bool | Whether RevOps should set this as the primary payment instrument. Is set automatically when it is the only instrument on the account | 
-
-__Note:__ You may notice a lot of overlap with the `BillingPreferences` object. RevOps maintains the primary instrument as the `BillingPreference`.
