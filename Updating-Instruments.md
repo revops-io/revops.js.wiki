@@ -1,4 +1,6 @@
-The revops.js `<PaymentMethod />` component allows you to build custom integrations updating an existing payment instrument. 
+The revops-js `<PaymentMethod />` component allows you to build custom integrations for updating existing payment instruments. 
+
+Due to the tokenization process, you will not be able to view the existing values. Revops-js will load the correct form depending on the method and preserve untokenized values like `currency`, but displaying the tokenized values would likely lead to confusion. 
 
 __Required Properties__
 
@@ -23,4 +25,10 @@ __Note:__ Currently, this workflow is only supported with the getToken() callbac
   }}
 />
 ```
+
+
+
+
 __Optionally__ you may provide the `getToken()` callback and the account information to the `<RevOpsAuth />` component.
+
+
