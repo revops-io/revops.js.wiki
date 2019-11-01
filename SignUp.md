@@ -1,3 +1,5 @@
+The <SignUp /> component creates an Account in RevOps using only an `accountId` supplied by the developer and an email that is provided by the customer. 
+
 ## Usage
 
 __Create a signup form to create accounts in RevOps with only a few lines of code.__
