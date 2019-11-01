@@ -8,7 +8,7 @@ __Create a signup form to create accounts in RevOps with only a few lines of cod
 ```jsx
 import React from 'react'
 
-import { PaymentMethod } from 'revops-js'
+import { SignUp } from 'revops-js'
 
 /* Default stylesheet to configure look and feel */
 import "revops-js/themes/defaultStyles.css"
