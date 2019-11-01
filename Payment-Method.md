@@ -1,6 +1,6 @@
 ## Usage
 
-### Create a payment portal to create and manage new customers with a few lines of code.
+__Create a payment portal to create and manage new customers with a few lines of code.__
 
 ```jsx
 import React from 'react'
