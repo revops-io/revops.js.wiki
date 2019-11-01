@@ -1,7 +1,7 @@
 # Intro
 This how-to covers how to build an authentication server to get a token from RevOps using Node and express.js.
 
-![Auth Server flow](https://storage.cloud.google.com/revops-living-proposals/public-images/RevOps%20Auth%20Server%20Token%20Flow.png)
+![Auth Server flow](https://storage.googleapis.com/revops-living-proposals/AuthServerTokenFlow.png)
 
 # Pre-flight Checklist
 - [Node/NPM](https://nodejs.org/en/download/) installed
