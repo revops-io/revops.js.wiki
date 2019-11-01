@@ -6,7 +6,7 @@ This how-to covers how to build an authentication server to get a token from Rev
 - your public/private key from your RevOps instance at `/integrations/api/key`
 - about 10 mins
 
-# Building the Server
+# Step 0 - Building the Server
 This provides step by step instruction on how to build our [Example Server](https://github.com/revops-io/revops.js/tree/master/example/server)
 
 1. Navigate to a new directory 
@@ -76,7 +76,7 @@ app.get('/token', function (req, res, next) {
 
 Now your server will be running on port 5000, or the port of your choosing.
 
-# Integrating with the Client Application 
+# Step 1 - Integrating with the Client Application 
 Next, let's define a callback function for getting it from the server. It takes an `accountId` as an argument and returns a token and will be called when necessary.
 
 ``` js
@@ -132,7 +132,7 @@ Next, we define a callback for the `<PaymentMethod />` component that takes an
 />
 ```
 
-# Testing 
+# Step 3 - Testing 
 Now we can run a quick test using CURL
 ``` curl
 $> curl 'http://localhost:5000/token?accountId=*'
