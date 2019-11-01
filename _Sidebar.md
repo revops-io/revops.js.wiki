@@ -9,4 +9,5 @@
   * [Components](https://github.com/revops-io/revops.js/wiki/Components)
     * [PaymentMethod](https://github.com/revops-io/revops.js/wiki/Payment-Method)
     * [RevOpsAuth](https://github.com/revops-io/revops.js/wiki/RevOpsAuth-Component)
+    * [SignUp](https://github.com/revops-io/revops.js/wiki/SignUp)
   * [Recommendations](https://github.com/revops-io/revops.js/wiki/Recommendations)
