@@ -10,6 +10,9 @@ Welcome to the revops.js wiki! Our docs are here to help you with everything you
     * [Using a JSON Web Token](https://github.com/revops-io/revops.js/wiki/Using-a-JSON-Web-Token)
     * [Building an Auth Token Server](https://github.com/revops-io/revops.js/wiki/Build-a-Secure-Auth-Token-Server)
     * [Updating Instruments](https://github.com/revops-io/revops.js/wiki/Updating-Instruments)
+  * [Components](https://github.com/revops-io/revops.js/wiki/Components)
+    * [PaymentMethod](https://github.com/revops-io/revops.js/wiki/Payment-Method)
+    * [RevOpsAuth](https://github.com/revops-io/revops.js/wiki/RevOpsAuth-Component)
   * [Recommendations](https://github.com/revops-io/revops.js/wiki/Recommendations)
 
 
