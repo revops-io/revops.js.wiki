@@ -150,4 +150,4 @@ We should see a payload that looks like this:
 You may also want to decode the JWT using [https://jwt.io/](https://jwt.io/)
 
 # Wrapping up
-Alright, you did it! You built a server that can get a token to communicate with RevOps. 
+Alright, you did it! You built a server that can securely get a token to communicate with RevOps. 
