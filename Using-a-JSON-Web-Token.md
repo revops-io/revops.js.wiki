@@ -1,4 +1,6 @@
-An alternative to using your public key is to use a [JSON Web Token](https://auth0.com/docs/jwt)(JWT) that is produced using your public or private key.
+An alternative to using your public key is to use a [JSON Web Token](https://auth0.com/docs/jwt)(JWT). 
+
+This token is produced using either your public or secret key and removes the need to send your API keys to the client, even when a secret key is required for the desired operation. This can be incredibly useful if you want customers to be able to update their own accounts.
 
 ## Getting a JWT 
 Revops.io has a secure endpoint, `https://vault.revops.io/token?accountId=`.
