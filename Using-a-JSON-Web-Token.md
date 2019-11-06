@@ -20,5 +20,4 @@ __Example token grant__
 }
 ``` 
 
-The `access_token` can be provided directly to the revops.js components or be fetched when needed, using a callback to an authentication server. The [Build an Auth Server](https://github.com/revops-io/revops.js/wiki/Build-a-Secure-Auth-Token-Server) example can be helpful for learning how to use a callback to get a new token. 
-
+The `access_token` can be provided directly to the revops.js components or be fetched when needed, using a callback to an authentication server. The [Build an Auth Server](https://github.com/revops-io/revops.js/wiki/Build-a-Secure-Auth-Token-Server) example is helpful for learning how to use a callback to get a new token.
