@@ -1,2 +1,2 @@
-## Additional Help
-If you need any additional help or have suggestions on how we can improve, please contact support@revops.io.
+## Get in Touch
+Join our Slack community at https://community.revops.io/ or email us at support@revops.io
