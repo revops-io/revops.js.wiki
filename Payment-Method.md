@@ -65,7 +65,7 @@ New in revops-js@1.0.0-beta13 you can also supply payment instrument information
     accountId: "your-account-id",
     email: "fizote@example.com"
   }}
-  methods = { ['card', 'ach']}
+  methods = { ['credit-card', 'ach']}
 />
 ```
 __Tip:__ When testing, we often input the test values for the `holderName`, `cardNumber`, `accountNumber` and `routingNumber`, to avoid having to fill them in every time. 
