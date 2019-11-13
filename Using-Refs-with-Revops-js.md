@@ -23,7 +23,7 @@ class SignupForm extends Component {
         <PaymentMethod
           publicKey={publicKey}
           account={{ accountId, email }}
-          defaultMethod="card"
+          defaultMethod="credit-card"
           // pass the reference to the revops component
           saveRef={this.saveRef}
         />
@@ -64,7 +64,7 @@ class SignupForm extends Component {
         <PaymentMethod
           publicKey={publicKey}
           account={{ accountId, email }}
-          defaultMethod="card"
+          defaultMethod="credit-card"
           saveRef={this.saveRef}
         />
         {/* Now we can call it when we submit the entire form */}
