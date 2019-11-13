@@ -43,6 +43,8 @@ __Authorization Properties:__ You must supply at least one way of authorizing th
 | styles | PropTypes.object | Inline CSS Style definition to customize the form.
 | apiOptions | PropTypes.object | Optional configuration properties that you can use to override a specific environment, or select a different api environment. Example: `apiOptions={{ env: 'sandbox' }}`. See API Configuration for more info. |
 
+__Note:__ In the `method` and `defaultMethod` property __"card"__ has been rename to __"credit-card"__. 
+
 ## Using Payment Method to Target a RevOps API
 | account.email | account.accountId | account.id | instrument.id | Resulting API actions |
 |:-:|:-:|:-:|:-:|:--|
