@@ -37,8 +37,8 @@ __Authorization Properties:__ You must supply at least one way of authorizing th
 |----------|:--------------:|:-------------|
 | account |    PropTypes.object   |  Initial account object to. |
 | logo | PropTypes.string | URL to your company logo |
-| methods | PropTypes.arrayOf(PropTypes.oneOf(['ach', 'card', 'plaid'])) | List of supported payment methods.
-| defaultMethod | PropTypes.oneOf(['ach', 'card', 'plaid']) | The payment method shown first.
+| methods | PropTypes.arrayOf(PropTypes.oneOf(['ach', 'credit-card', 'plaid'])) | List of supported payment methods.
+| defaultMethod | PropTypes.oneOf(['ach', 'credit-card', 'plaid']) | The payment method shown first.
 | saveRef | PropTypes.shape({ current: PropTypes.any }) | Assign a ref to add an external save button. If assigned, it will hide built-in buttons.
 | styles | PropTypes.object | Inline CSS Style definition to customize the form.
 | apiOptions | PropTypes.object | Optional configuration properties that you can use to override a specific environment, or select a different api environment. Example: `apiOptions={{ env: 'sandbox' }}`. See API Configuration for more info. |
