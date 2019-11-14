@@ -6,7 +6,8 @@ __Note:__ Revops-js uses secure iframes for the data collection and tokenization
 |----------|:--------------:|-------------:|
 | inputStyles | PropTypes.object | Styles for input fields. `&:focus` state can also be styled. |
 | buttonStylesPrimary | PropTypes.object | Styles for your primary CTA. |
-| cardWidth | PropTypes.object | Styles provides to the outter most component.  |
+| sectionStyle | PropTypes.object | Styles provides to the outter most component.  |
+| cardWidth (dep.) | PropTypes.object | Replaced by `sectionStyle`  |
 
 You can use CSS properties to customize the appearance of `<PaymentMethod />` and `<SignUp />. Most common are:
 - `background`
