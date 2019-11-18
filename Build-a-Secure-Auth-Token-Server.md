@@ -116,7 +116,7 @@ getToken = async (accountId) => {
 
 There are a few key insights here:
 1. The returned payload must preserve the `access_token` property of the JSON payload
-2. The function is asynchronous and will block until it receives a token
+2. The function is asynchronous
 3. The callback must take and then use an `accountId` that is passed to it. Revops.js knows which parameters to pass based on the operation. 
 
 Next, we define a callback for the `<PaymentMethod />` component that takes an 
