@@ -30,7 +30,6 @@ The properties are only applied to certain form fields.
 | Property     | Type                                 | Definintion                                  |
 | :----------- | :----------------------------------- | :------------------------------------------- |
 | showCardIcon | bool \| CSS in JS                    | Determines whether the card icon will appear |
-| options      | shape({value: string, text: string}) | Options for selects                          |
 
 Let's look at what it would like if we want the card icon to appear on the left and not the right side.
 
