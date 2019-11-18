@@ -1,4 +1,5 @@
-# Document in progress. 
+# Feature in progress
+This feature is currently unavailable and may undergo significant changes.  
 
 ```jsx
 <PaymentMethod
