@@ -1,5 +1,5 @@
 # No Code Required Preview
-We built an example at https://codesandbox.io/s/sample-revopsjs-form-tx6kv for you! 
+We built an example at https://codesandbox.io/s/sample-revopsjs-form-tx6kv
 
 It only takes a few steps:
 
