@@ -14,7 +14,7 @@ This feature is currently unavailable and may undergo significant changes.
 />
 ```
 
-## Allowed properties
+## Allowed Properties
 
 | Property    | Type      | Definintion                                                |
 | :---------- | :-------- | :--------------------------------------------------------- |
@@ -23,7 +23,7 @@ This feature is currently unavailable and may undergo significant changes.
 | errorColor  | color     | Modifies the color of the invalid text in the form element |
 | css         | CSS in JS | CSS declaration for the form element                       |
 
-### Special Props
+### Special Properties
 
 The properties are only applied to certain form fields.
 
