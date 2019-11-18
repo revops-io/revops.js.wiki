@@ -48,10 +48,10 @@ __Note:__ In the `method` and `defaultMethod` property __"card"__ has been renam
 ## Using Payment Method to Target a RevOps API
 | account.email | account.accountId | account.id | instrument.id | Resulting API actions |
 |:-:|:-:|:-:|:-:|:--|
-|   |    |   |   | No-op, not enough information to create an account |
-| ✅| ✅|   |   | Creates an account and add instruments using the Accounts API  |
-| ✅| ✅| ✅|   | Adds an instrument to the account using the Instrument API |
-| ✅| ✅| ✅| ✅| Updates the selected payment instrument using the Instrument API |
+|   |    |   |   | __No-op__, not enough information to create an account |
+| ✅| ✅|   |   | Creates an account and add instruments using the __Accounts API__  |
+| ✅| ✅| ✅|   | Adds an instrument to the account using the __Instrument API__ |
+| ✅| ✅| ✅| ✅| Updates the selected payment instrument using the __Instrument API__ |
 
 ## Working with Instruments
 New in revops-js@1.0.0-beta13 you can also supply payment instrument information to the <PaymentMethod /> component. See more in the official docs, [Instrument API](https://www.revops.io/docs/rest-api/instruments)
