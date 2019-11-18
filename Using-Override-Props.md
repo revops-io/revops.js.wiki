@@ -34,7 +34,7 @@ The properties are only applied to certain form fields.
 
 Let's look at what it would like if we want the card icon to appear on the left and not the right side.
 
-###
+## Usage
 
 Each key corresponds to the id of the DOM element.
 
@@ -42,7 +42,7 @@ Each key corresponds to the id of the DOM element.
 <div id="card-number" class="field card-name-container"></div>
 ```
 
-#### Possible Key
+### Possible Keys
 
 __Credit Card__
 * card-cvc
