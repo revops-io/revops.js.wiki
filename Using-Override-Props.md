@@ -1,4 +1,4 @@
-`overrideProps` are a means to customize individual form elements. They are explicit definitions that allow you to override certain properties. 
+`overrideProps` are a means to customize individual form elements. They are explicit definitions that allow you to override certain properties like the placeholder text. 
 
 ```jsx
 <PaymentMethod
