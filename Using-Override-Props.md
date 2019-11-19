@@ -1,5 +1,4 @@
-# Feature is in Development
-This feature is currently unavailable and may undergo significant changes.  
+`overrideProps` are a means to customize individual form elements. They are explicit definitions that allow you to override certain properties. 
 
 ```jsx
 <PaymentMethod
