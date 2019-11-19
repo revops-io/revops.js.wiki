@@ -17,10 +17,10 @@
 
 | Property    | Type      | Definintion                                                |
 | :---------- | :-------- | :--------------------------------------------------------- |
-| placeholder | string    | Modifies the placeholder text of the form element          |
-| color       | color     | Modifies the color of the valid text in the form element   |
-| errorColor  | color     | Modifies the color of the invalid text in the form element |
-| css         | CSS in JS | CSS declaration for the form element                       |
+| placeholder | Proptype.string   | Modifies the placeholder text of the form element          |
+| color       | Proptype.string   | Modifies the color of the valid text in the form element   |
+| errorColor  | Proptype.string   | Modifies the color of the invalid text in the form element |
+| css         | Proptype.object() | CSS in JS declaration for the form element                 |
 
 ### Special Properties
 
@@ -28,7 +28,7 @@ The properties are only applied to certain form fields.
 
 | Property     | Type                                 | Definintion                                  |
 | :----------- | :----------------------------------- | :------------------------------------------- |
-| showCardIcon | bool \| CSS in JS                    | Determines whether the card icon will appear |
+| showCardIcon | Proptype.oneOf([object, bool])       | Determines whether the card icon will appear. See below |
 
 Let's look at what it would like if we want the card icon to appear on the left and not the right side.
 
