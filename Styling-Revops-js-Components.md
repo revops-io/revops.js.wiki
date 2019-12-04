@@ -3,7 +3,7 @@ Revops-js provides a number of ways to style its components. This can be essenti
 __Note:__ Revops-js uses secure iframes for the data collection and tokenization which can make them difficult to style using normal CSS. Fortunately, revops-js provides the `inputStyles` property to pass styles directly to the iframe.
 
 | Prop     |      type      |  Description |
-|----------|:--------------:|-------------:|
+|----------|:--------------:|:-------------|
 | inputStyles | PropTypes.object | Styles for input fields. `&:focus` state can also be styled. |
 | buttonStylesPrimary | PropTypes.object | Styles for your primary CTA. |
 | sectionStyle | PropTypes.object | Styles provides to the outer most component.  |
