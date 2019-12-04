@@ -48,6 +48,13 @@ export default App;
 | showCardLink         | PropTypes.bool                                                      | When set to `false` it will disable the `Pay by credit card instead` link.                                                                                                                                     |
 | showACHLink          | PropTypes.bool                                                      | When set to `false` it will disabl the `Pay by credit card instead` link.                                                                                                                                      |
 | defaultMethod (dep.) | PropTypes.oneOf(['ach', 'credit-card', 'plaid'])                    | Replaced by the `method` property                                                                                                                                                                              |
+| achLink | PropTypes.node | Customized link that switches to the ACH payment method. [See Using Custom Labels for more info.](https://github.com/revops-io/revops.js/wiki/Styling-Revops-js-Components/_edit#using-custom-labels) |
+| creditCardLink | PropTypes.node | Customized link that switches to the credit card payment method. [See Using Custom Labels for more info.](https://github.com/revops-io/revops.js/wiki/Styling-Revops-js-Components/_edit#using-custom-labels) |
+| plaidLink | PropTypes.node |  Customized link that switches to the Plaid payment method. [See Using Custom Labels for more info.](https://github.com/revops-io/revops.js/wiki/Styling-Revops-js-Components/_edit#using-custom-labels) |
+| creditCardLabel | PropTypes.node | User-defined header used for the ACH payment method. |
+| achLabel | PropTypes.node | User-defined header used for the credit card payment method. |
+| plaidLabel | PropTypes.node | User-defined header used for the Plaid payment method. |
+
 
 **Note:** In the `method` and `defaultMethod` property **"card"** has been rename to **"credit-card"**.
 
