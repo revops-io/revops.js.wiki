@@ -56,12 +56,13 @@ __Example of Custom Styling__
 ```
 
 ## Using Custom Labels
-When using the `creditCardLabel` `achLabel` & `plaidLabel` property you __MUST__ handle the changing of the payment method explicitly by setting the `method` property on the `<PaymentMethod />` component.
+When using the custom `creditCardLabel` `achLabel` & `plaidLabel` properties you __MUST__ control the current `method` __explicitly__. The internal state management will be __disabled__ anytime the `method` property is defined on the `<PaymentMethod />`. See the example below for a managed solution for controlling the current `method`.
 
-__Example__
+__Example:__
 
 ```jsx
 <PaymentMethod
+  method={this.state.method} // required when using custom labels
   achLink={<p onClick={() => this.setState({ method: "ach" })}>Pay by Bank</p>}
   creditCardLink={
     <p onClick={() => this.setState({ method: "credit-card" })}>Pay by CC</p>
@@ -69,7 +70,6 @@ __Example__
   plaidLink={
     <p onClick={() => this.setState({ method: "plaid" })}>Pay by Plaid</p>
   }
-  method={this.state.method}
 />
 ```
 
