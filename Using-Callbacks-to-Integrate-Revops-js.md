@@ -5,7 +5,7 @@ This callback is triggered when the revops-js component successfully submits its
 
 __Note:__ If creating an __Instrument & Account__, they both will be included in the return payload as shown below.
 
-```json
+```js
 {
   "id": ":acct_id",
   "uri": "/v1/accounts/:acct_id",
@@ -49,30 +49,30 @@ __Note:__ If creating an __Instrument & Account__, they both will be included in
   "instrument": {
     "id": ":inst_id",
     "uri": "/v1/accounts/:acct_id/instruments/:inst_id",
-    "account_number": "645388146789",
+    "account_number": "645388146789",  // tokenized
     "bank_name": "",
-    "card_cvv": "264",
+    "card_cvv": "264",  // tokenized
     "card_expdate": {
-      "month": "05081d0",
-      "year": "4311"
+      "month": "05081d0",  // tokenized
+      "year": "4311"  // tokenized
     },
-    "card_number": "2454454410121111",
+    "card_number": "2454454410121111",  // tokenized
     "card_token": "",
     "country": "US",
     "currency": "usd",
     "date_created": "2019-12-06T00:06:15+00:00",
     "date_updated": "2019-12-06T00:18:33.111371+00:00",
-    "holder_name": "tok_live_token",
+    "holder_name": "tok_live_token",  // tokenized
     "is_business": false,
     "is_individual": false,
     "last4": "",
     "method": "credit-card",
-    "postal_code": "10576",
+    "postal_code": "10576", // tokenized
     "provider": "stripe",
     "provider_fingerprint": "ABCTP1Q3w3vPMPxy",
     "provider_id": "pm_abcUWiLPLN7dVpu1S4CdwpJm",
     "provider_token": "",
-    "routing_number": "917800000",
+    "routing_number": "917800000", // tokenized
     "status": "verified"
   }
 }
