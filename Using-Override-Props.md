@@ -43,7 +43,7 @@ Each key corresponds to the id of the DOM element.
 <div id="card-number" class="field card-name-container"></div>
 ```
 
-#### Possible Key
+#### Possible Keys
 
 **Credit Card**
 
