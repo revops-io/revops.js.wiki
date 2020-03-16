@@ -34,56 +34,9 @@ class SignupForm extends Component {
 }
 ```
 
-Next, we will call the revops `onSubmit` method using the ref by defining the `submitSecure` method in our component. 
+Next, we will call the revops `onSubmit` method using the ref by defining the `submitSecure` method in our component. This returns a `Promise` that can be used to handle the response when successful or catch network and validation errors.  
 
-```jsx
-class SignupForm extends Component {
-  constructor(props) {
-    super(props)
-
-    // define the reference to the component
-    this.saveRef = React.createRef()
-  }
-
-  submitSecure = (e) => {
-    // only needed if part of a form
-    e.preventDefault()
-
-    // Tell RevOps to create the account.
-    if (!!this.saveRef === true) {
-      this.saveRef.current.onSubmit()
-    }
-  }
-
-  render() {
-  const { accountId, email } = this.props
-  return (
-    <div>
-      <form>
-        {/* ... */}
-        <PaymentMethod
-          publicKey={publicKey}
-          account={{ accountId, email }}
-          defaultMethod="credit-card"
-          saveRef={this.saveRef}
-        />
-        {/* Now we can call it when we submit the entire form */}
-        <input type="submit" onClick={this.submitSecure} />
-        </form>
-      </div>
-    )
-  }
-}
-```
-
-Now we can now control the submission process of the `<PaymentMethod />` component from its parent component as one unified workflow.
-
-## Using onSubmit as a Promise
-The `onSubmit` method will return a Promise and can be handled asynchronously if desired. These provide an alternative to the callbacks available but can be used together without issue. 
-
-__Please note:__ that both validation and network errors will be returned in the promise rejection method. 
-
-__Example:__
+**Note:** the `catch` method should be implemented to avoid any unhandled errors. 
 
 ```jsx
 class SignupForm extends Component {
@@ -111,17 +64,24 @@ class SignupForm extends Component {
   }
 
   render() {
-    const { accountId, email } = this.props
-    return (
-      <div>
+  const { accountId, email } = this.props
+  return (
+    <div>
+      <form>
+        {/* ... */}
         <PaymentMethod
           publicKey={publicKey}
           account={{ accountId, email }}
           defaultMethod="credit-card"
           saveRef={this.saveRef}
         />
+        {/* Now we can call it when we submit the entire form */}
+        <input type="submit" onClick={this.submitSecure} />
+        </form>
       </div>
     )
   }
 }
 ```
+
+Now we can now control the submission process of the `<PaymentMethod />` component from its parent component as one unified workflow.
