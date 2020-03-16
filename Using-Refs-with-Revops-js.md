@@ -77,3 +77,49 @@ class SignupForm extends Component {
 ```
 
 Now we can now control the submission process of the `<PaymentMethod />` component from its parent component as one unified workflow.
+
+## Using onSubmit as a Promise
+The `onSubmit` method will return a Promise and can be handled asynchronously if desired. 
+
+__Example:__
+
+```jsx
+class SignupForm extends Component {
+  constructor(props) {
+    super(props)
+
+    // define the reference to the component
+    this.saveRef = React.createRef()
+  }
+
+  submitSecure = () => {
+    // tell the revops form to submit itself
+    if (!!this.saveRef === true) {
+      // onSubmit will return a promise
+      this.saveRef.current
+        .onSubmit()
+        .then(res => {
+          console.log(res)
+        })
+        .catch(err => {
+          // both validation and network errors are return by `reject` in the promise
+          console.log(err)
+        });
+    }
+  }
+
+  render() {
+    const { accountId, email } = this.props
+    return (
+      <div>
+        <PaymentMethod
+          publicKey={publicKey}
+          account={{ accountId, email }}
+          defaultMethod="credit-card"
+          saveRef={this.saveRef}
+        />
+      </div>
+    )
+  }
+}
+```
