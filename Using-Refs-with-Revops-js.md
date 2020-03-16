@@ -34,7 +34,7 @@ class SignupForm extends Component {
 }
 ```
 
-Next, we will call the revops `onSubmit` method using the ref by defining the `submitSecure` method in our component.
+Next, we will call the revops `onSubmit` method using the ref by defining the `submitSecure` method in our component. 
 
 ```jsx
 class SignupForm extends Component {
@@ -79,7 +79,9 @@ class SignupForm extends Component {
 Now we can now control the submission process of the `<PaymentMethod />` component from its parent component as one unified workflow.
 
 ## Using onSubmit as a Promise
-The `onSubmit` method will return a Promise and can be handled asynchronously if desired. 
+The `onSubmit` method will return a Promise and can be handled asynchronously if desired. These provide an alternative to the callbacks available but can be used together without issue. 
+
+Please note: that both validation and network errors will be returned in the promise rejection method. 
 
 __Example:__
 
