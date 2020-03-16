@@ -81,7 +81,7 @@ Now we can now control the submission process of the `<PaymentMethod />` compone
 ## Using onSubmit as a Promise
 The `onSubmit` method will return a Promise and can be handled asynchronously if desired. These provide an alternative to the callbacks available but can be used together without issue. 
 
-Please note: that both validation and network errors will be returned in the promise rejection method. 
+__Please note:__ that both validation and network errors will be returned in the promise rejection method. 
 
 __Example:__
 
