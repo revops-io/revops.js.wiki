@@ -23,6 +23,7 @@
 | errorMsg        | React node | Anything that can be rendered that should take the place of the default validation message. |
 | showInlineError | boolean    | Overrides the current `showInlineError` setting for the particular form element.            |
 | autoFocus       | boolean    | When `true` it focused the form element when loaded.                   |
+| hide            | boolean    | When `true` the form element will be hidden. Only available for`bank-postalcode` and `card-postalcode` |                  
 
 ### Special Props
 
