@@ -13,9 +13,9 @@
 
 ## Allowed properties
 
-| Property        | Type       | Definintion                                                                                 |
+| Property        | Type       | Definition                                                                                 |
 | :-------------- | :--------- | :------------------------------------------------------------------------------------------ |
-| label           | React node | Anything that can be rendered that should take the place of the default form element label.         |
+| label           | string     | Modifies the label text above the input. This text will also be used in the error message for that field. |
 | placeholder     | string     | Modifies the placeholder text of the form element.                                          |
 | color           | color      | Modifies the color of the valid text in the form element.                                   |
 | errorColor      | color      | Modifies the color of the invalid text in the form element.                                 |
