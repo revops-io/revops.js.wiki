@@ -55,7 +55,7 @@ export default App;
 | achLabel | PropTypes.node | User-defined header used for the credit card payment method. |
 | plaidLabel | PropTypes.node | User-defined header used for the Plaid payment method. |
 | defaultMethod (dep.) | PropTypes.oneOf(['ach', 'credit-card', 'plaid'])                    | Replaced by the `method` property                                                                                                                                                                              |
-
+| postalCodeValidations | PropTypes.arrayOf(PropTypes.string) | User-defined list of validation rules to apply to postal code fields. Default ["required"].  See [Available Validation types](#validations) |
 
 **Note:** In the `method` and `defaultMethod` property **"card"** has been rename to **"credit-card"**.
 
@@ -88,3 +88,30 @@ Similar to the `Account` object you may also provide an `Instrument` to the comp
 ```
 
 **Tip:** When testing, we often input the test values for the `holderName`, `cardNumber`, `accountNumber` and `routingNumber`, to avoid having to fill them in every time.
+
+## Available Validation Types <a id="validations"></a>
+
+Validation rules can be applied to the postal code field depending on your application requirements.  Multiple validation rules can be passed in as an array of strings.
+
+| Rule | Description |
+| ---- | ----------- |
+| required | Used to require user input (default) |
+| /^([0-9].*)$/ | User defined regular expression to validate an input value. |
+| postal_code/<list_of_countries> | Use this rule to validate country postal codes.  For example: `postal_code/us` or `postal_code/us,ca` |
+
+
+### Countries available for `postal_code` validation
+
+- AD, AM, AR, AS, AT, AU, AX, AZ, BA, BB, BD, BE, BG, BH, BM, BN, BR, 
+- BY, CA, CC, CH, CK, CL, CN, CR, CS, CV, CX, CY, CZ, DE, DK, DO, DZ, 
+- EC, EE, EG, ES, ET, FI, FK, FM, FO, FR, GE, GF, GG, GL, GN, GP, GR, 
+- GS, GT, GU, GW, HM, HN, HR, HT, HU, ID, IE, IL, IM, IN, IO, IQ, IS, 
+- IT, JE, JO, JP, KE, KG, KH, KR, KW, KZ, LA, LB, LI, LK, LR, LS, LT, 
+- LU, LV, MA, MC, MD, ME, MG, MH, MK, MN, MP, MQ, MT, MU, MV, MX, MY, 
+- NC, NE, NF, NG, NI, NL, NO, NP, NZ, OM, PF, PG, PH, PK, PL, PM, PN, 
+- PR, PT, PW, PY, RE, RO, RS, RU, SA, SE, SG, SH, SI, SJ, SK, SM, SN, 
+- SO, SZ, TC, TH, TJ, TM, TN, TR, TW, UA, UK, US, UY, UZ, VA, VE, VI, 
+- WF, XK, YT, YU, ZA, ZM
+
+INTL - can be used as universal validation for all countries.
+
